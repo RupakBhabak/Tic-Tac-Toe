@@ -11,13 +11,13 @@ win_matches = [[1, 2, 3], [4, 5, 6], [7, 8, 9], [1, 4, 7], [2, 5, 8], [3, 6, 9],
 def check_for_win(board_data, f="p"):
     for i in range(len(win_matches)):
         current_case = win_matches[i]
-        
+
         if f.lower() == "p":
             if (board_data[current_case[0]-1] == 1 and board_data[current_case[1]-1] == 1 and board_data[current_case[2]-1] == 1):
-                return True 
+                return True
         else:
             if (board_data[current_case[0]-1] == -1 and board_data[current_case[1]-1] == -1 and board_data[current_case[2]-1] == -1):
-                return True 
+                return True
     return False
 
 def computer_next_turn(board_data):
@@ -26,7 +26,7 @@ def computer_next_turn(board_data):
 
     print("Thinking....")
     sleep(randint(1, 3))
-    
+
     for i in range(len(board_data)):
         if (board_data[i] != 0):
             valid_options.remove(i)
@@ -41,7 +41,7 @@ def computer_next_turn(board_data):
 
             if check_for_win(temp_board_data, "c"):
                 return valid_options[j]
-        
+
     if board_data[4] == 0:
         chance = randint(1, 2)
         if chance == 1:
@@ -64,7 +64,7 @@ def computer_next_turn(board_data):
             for match in win_matches:
                 if (put_by_computer[i] + 1) in match:
                     current_possible_matches.append(match)
-        
+
         for match in current_possible_matches:
             for j in range(len(match)):
                 if (board_data[match[j] - 1] == 0):

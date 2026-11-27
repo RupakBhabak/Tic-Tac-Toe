@@ -30,7 +30,7 @@ def show_popup(text, game, root):
     def close_all():
         popup.destroy()
         game.destroy()
-        root.deiconify() 
+        root.deiconify()
 
     close_button = tk.Button(popup, text="OK", command=close_all)
     close_button.pack(pady=5)
@@ -92,7 +92,7 @@ def on_click_box(row, col, info, game, root):
             if check_for_draw(modified_board_data):
                 show_result(3, game, root)
                 return
-            
+
             info.config(text=f"Player 2's turn ({player_2_symbol})")
             info.update()
 
@@ -114,7 +114,7 @@ def on_click_box(row, col, info, game, root):
             if check_for_draw(modified_board_data):
                 show_result(3, game, root)
                 return
-            
+
             info.config(text=f"Player 1's turn ({player_1_symbol})")
             info.update()
 
@@ -134,7 +134,7 @@ def render_game_pvp(root):
              [0, 0, 0],
              [0, 0, 0]]
     player_1_turn = True
-    
+
     root.withdraw()
     game = tk.Toplevel()
     game.title("Player vs Player")

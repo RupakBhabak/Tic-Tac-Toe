@@ -30,7 +30,7 @@ def show_popup(text, game, root):
     def close_all():
         popup.destroy()
         game.destroy()
-        root.deiconify() 
+        root.deiconify()
 
     close_button = tk.Button(popup, text="OK", command=close_all)
     close_button.pack(pady=5)
@@ -148,7 +148,7 @@ def render_game_pvc(root):
     root.withdraw()
     game = tk.Toplevel()
     game.title("Player vs Computer")
-    
+
     player_symbol = choice(["X", "O"])
     if player_symbol == "X":
         computer_symbol = "O"
