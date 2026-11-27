@@ -1,6 +1,6 @@
-# Tic Tac Toe GUI
+# Tic-Tac-Toe
 
-Tic Tac Toe GUI is a small desktop game built with Python and Tkinter. It opens with a simple main menu where you can choose a two-player match, play against the computer, or exit the application. Each game is displayed in a resizable 3x3 button grid, with turn information shown above the board and a result dialog appearing when somebody wins or the board fills up.
+Tic-Tac-Toe is a small GUI-based desktop game built with Python and Tkinter. It opens with a simple main menu where you can choose a two-player match, play against the computer, or exit the application. Each game is displayed in a resizable 3x3 button grid, with turn information shown above the board and a result dialog appearing when somebody wins or the board fills up.
 
 The project keeps the two game modes separate so that their rules remain easy to follow. In Player vs Player mode, two people take turns on the same computer. In Player vs Computer mode, the computer responds after the player moves; both modes randomly assign X and O at the start of a round, so neither player always has the same advantage. Winning squares are highlighted, and the Back button returns to the main menu without closing the application.
 
